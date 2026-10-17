@@ -1,6 +1,6 @@
 {
  "v": 2,
- "ts": 1791300311,
+ "ts": 1792248881,
  "ids": [],
  "lic": [
   {
@@ -16,6 +16,10 @@
    "exp": "20261001"
   },
   {
+   "id": "HE263PXND7",
+   "exp": "20271017"
+  },
+  {
    "id": "JANEF8JXX2",
    "exp": "0"
   },
@@ -28,5 +32,5 @@
    "exp": "20261031"
   }
  ],
- "sig": "HgwOcAzZmJVno-HjhTB6kdqkPQIiCRKcRmGPDxnzYXjNpA4V2k8BdKIbd3CjV3dJWCQzZJ1o95OhxECsGVxM_g"
+ "sig": "kqu7jLkC1ILRw5WgLS94Xgk7-W7HZjvvWJz1KGlK3_pF773czvnHlC14FmJUd_XVlb46qwtIrijcUqxHwQe-7g"
 }
