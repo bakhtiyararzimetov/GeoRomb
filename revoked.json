@@ -1,6 +1,6 @@
 {
  "v": 2,
- "ts": 1796062089,
+ "ts": 1798275404,
  "ids": [],
  "lic": [
   {
@@ -28,6 +28,10 @@
    "exp": "20271006"
   },
   {
+   "id": "KQ4V453R82",
+   "exp": "20270102"
+  },
+  {
    "id": "TBXAJL9K3Y",
    "exp": "20261031"
   },
@@ -36,5 +40,5 @@
    "exp": "20261207"
   }
  ],
- "sig": "PGTcuxXvEQgXHYeB3Ik9-SIed8su8ZL3jWzn3L1slEHdV8JbTVnPDS5TSYYyqabrgTHfZeRiIXb7YSPtcnJt_A"
+ "sig": "XPy20a8A4hOY_Q-yTNngbyLHn_OVsePMxWq1MjoJnwxVXxRQD3SxDYHQqsKGAS3TPYPxQVBZ55LrN_7d_SHKrw"
 }
